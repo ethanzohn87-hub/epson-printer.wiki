@@ -24,7 +24,7 @@ For occasional printing, a basic model may be enough. If several family members 
 
 ## 2. Best Epson Printers for Students
 
-Students regularly print assignments, lecture notes, research materials and educational documents. For these requirements, an [[text](url)](https://www.techlandbd.com/office-solution/printer/epson-brand-printer) with a suitable ink system and reliable document-printing features can be useful.
+Students regularly print assignments, lecture notes, research materials and educational documents. For these requirements, an [Epson printer](https://www.techlandbd.com/office-solution/printer/epson-brand-printer)] with a suitable ink system and reliable document-printing features can be useful.
 
 Before choosing a model, consider how frequently you print and whether you need colour documents.
 
@@ -86,7 +86,7 @@ EcoTank and multifunction describe different aspects of a printer.
 
 EcoTank refers to Epson's refillable ink tank system. Multifunction describes printers that combine multiple functions, such as printing, scanning and copying.
 
-Some [[text](url)](https://www.techlandbd.com/office-solution/printer/epson-brand-printer) offer both features. For example, an EcoTank multifunction printer may suit users who need regular printing along with scanning and copying.
+Some [Epson printers](https://www.techlandbd.com/office-solution/printer/epson-brand-printer) offer both features. For example, an EcoTank multifunction printer may suit users who need regular printing, scanning, and copying.
 
 Before purchasing, check the exact model specifications rather than assuming every EcoTank printer includes the same features.
 
